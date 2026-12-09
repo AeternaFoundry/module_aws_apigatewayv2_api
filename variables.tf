@@ -60,7 +60,7 @@ EOT
         v.api_key_selection_expression == null || (contains(["$context.authorizer.usageIdentifierKey", "$request.header.x-api-key"], v.api_key_selection_expression))
       )
     ])
-    error_message = "must be one of: $context.authorizer.usageIdentifierKey, $request.header.x-api-key"
+    error_message = "must be one of: \"$context.authorizer.usageIdentifierKey\", \"$request.header.x-api-key\""
   }
   # Note: 9 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
